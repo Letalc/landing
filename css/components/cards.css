@@ -1,0 +1,58 @@
+/* Your card CSS file */
+.card-category{
+  color: white;
+  height: 200px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  text-shadow: 2px 2px 5px black;
+  border-radius: 10px;
+  width: 700px;
+  box-shadow: 5px 5px 20px black;
+  font-size: 80px;
+}
+.card-product{
+  display: flex;
+  align-items: center;
+  background-color: white;
+  width: 700px;
+  box-shadow: 5px 5px 20px black;
+}
+.card-trip{
+  background-color: lightblue;
+  box-shadow: 5px 5px 20px black;
+  width: 700px;
+  margin: 15px 15px;
+}
+.card-product img{
+  height: 200px;
+  margin-right: 25px;
+}
+.card-product h2, p{
+  margin: 0;
+}
+.card-product p {
+  color: gray;
+}
+.card-trip img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+.card-trip-info{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 40px;
+}
+.card-trip-info h2 {
+  margin: 0;
+  font-size: 40px
+}
+.card-trip-info p {
+  margin: 0;
+  font-size: 25px;
+  color: black;
+}
